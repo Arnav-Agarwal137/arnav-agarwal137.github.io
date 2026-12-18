@@ -55,7 +55,8 @@
 <li>Done the NIH clinical research course, Good Clinical Practice and TCPS 2 research ethics.</li>
 </ul>
 
-<p>arnavagarwal3316@gmail.com · <a href="https://github.com/Arnav-Agarwal137">GitHub</a> · <a href="https://www.linkedin.com/in/arnav-agarwal-623526436/">LinkedIn</a></p>
+<p><b>Looking to connect.</b> Students and researchers working on AI for drug discovery, people building things for medicine, and anyone running a project or competition that could use another pair of hands. Say hello:</p>
+<p><a href="mailto:arnavagarwal3316@gmail.com?subject=Hello%20Arnav">arnavagarwal3316@gmail.com</a> · <a href="https://github.com/Arnav-Agarwal137">GitHub</a> · <a href="https://www.linkedin.com/in/arnav-agarwal-623526436/">LinkedIn</a></p>
 </div>
 <!--PT-START-->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -64,7 +65,7 @@
 .tg{position:fixed;top:14px;right:16px;z-index:100;display:flex;align-items:center;gap:10px;font:600 11px/1 "Inter Tight",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#777;background:none;border:0;cursor:pointer;padding:8px 10px}
 .tg .tk{width:44px;height:22px;border-radius:99px;border:1.5px solid currentColor;position:relative;transition:.3s}
 .tg .tk::after{content:"";position:absolute;top:2.5px;left:3px;width:14px;height:14px;border-radius:50%;background:currentColor;transition:.3s}
-body.pt-on .tg{color:#1a1814}body.pt-on .tg .tk::after{left:24px}
+body.pt-on .tg{color:#1a1814;background:#efe9dbf2;border-radius:99px}body.pt-on .tg .tk::after{left:24px}
 .tg b{font-weight:700}
 #pt{display:none}
 body.pt-on{max-width:none;margin:0;padding:0;background:#efe9db;color:#1a1814;font-family:"Inter Tight",system-ui,sans-serif}
@@ -95,6 +96,14 @@ body.pt-on #plain{display:none}body.pt-on #pt{display:block}
 .gap{aspect-ratio:1/1.08}
 .pt-foot{position:relative;max-width:1500px;margin:28px auto 0;display:flex;flex-wrap:wrap;gap:6px 22px;font:500 13px "Inter Tight";color:#3b362d}
 .pt-foot a{color:var(--ink);font-weight:700}
+.connect{position:relative;max-width:1500px;margin:36px auto 0;border:2px solid var(--ink);background:var(--bone);padding:clamp(18px,3vw,34px);display:grid;grid-template-columns:1fr auto;gap:22px 36px;align-items:center;box-shadow:10px 10px 0 var(--c-tool)}
+.connect h2{font:400 clamp(30px,4vw,52px)/1 "Instrument Serif",Georgia,serif;margin:0 0 10px}
+.connect p{margin:0;max-width:62ch;font-size:16px;line-height:1.6;color:#3b362d}
+.cn-r{display:flex;flex-wrap:wrap;gap:10px}
+.cn-b{display:inline-block;background:var(--ink);color:var(--bone);text-decoration:none;font:700 12px "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:13px 18px;border:2px solid var(--ink);transition:transform .2s,background .2s,color .2s}
+.cn-b.alt{background:none;color:var(--ink)}
+.cn-b:hover,.cn-b:focus-visible{transform:translateY(-3px);background:var(--c-tool);border-color:var(--c-tool);color:var(--bone);outline:none}
+@media(max-width:760px){.connect{grid-template-columns:1fr}}
 .hl{display:flex;flex-wrap:wrap;gap:8px 10px;margin:18px 0 0;padding:0;list-style:none}
 .hl li{margin:0;font:500 13px/1.2 "Inter Tight",sans-serif;border:1.5px solid var(--ink);background:var(--bone);padding:8px 12px;color:var(--ink)}
 .hl b{font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:12px;margin-right:4px}
@@ -131,6 +140,7 @@ body.pt-on #plain{display:none}body.pt-on #pt{display:block}
  </div>
  <div class="pt-leg" id="leg"></div>
  <div class="grid" id="grid"></div>
+ <section class="connect" aria-label="Connect with me"><div class="cn-l"><h2>Let's connect.</h2><p>I'm looking for people to connect with: students and researchers working on AI for drug discovery, people building things for medicine, and anyone running a project or competition that could use another pair of hands. If that sounds like you, say hello.</p></div><div class="cn-r"><a class="cn-b" href="mailto:arnavagarwal3316@gmail.com?subject=Hello%20Arnav">Email me</a><a class="cn-b alt" href="https://www.linkedin.com/in/arnav-agarwal-623526436/">LinkedIn</a><a class="cn-b alt" href="https://github.com/Arnav-Agarwal137">GitHub</a></div></section>
  <div class="pt-foot"><span>arnavagarwal3316@gmail.com</span><a href="https://github.com/Arnav-Agarwal137">GitHub</a><a href="https://www.linkedin.com/in/arnav-agarwal-623526436/">LinkedIn</a></div>
 </main>
 <div id="card" role="dialog" aria-modal="true" aria-label="Element details"><div class="cd" id="cd"></div></div>
@@ -180,7 +190,7 @@ function open(it){cd.style.setProperty('--cc',CAT[it.cat][1]);
 function close(){card.classList.remove('on')}
 card.addEventListener('click',e=>{if(e.target===card)close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 // Three new transitions (the test tube was rejected as not smooth/premium). Each: tr?(done).
-const FX={chroma:true,glow:true,sound:true,bloom:true};document.body.classList.add('fx-glow');
+const FX={chroma:true,glow:true,bloom:true};document.body.classList.add('fx-glow');
 const TRX=(function(){
  const body=document.body,plain=document.getElementById('plain'),pt=document.getElementById('pt'),tg=document.getElementById('tg');
  const rnd=(a,b)=>a+Math.random()*(b-a);
@@ -248,15 +258,7 @@ const TRX=(function(){
   raf=requestAnimationFrame(step)}
  return {1:tr1,2:tr2,3:tr3}})();
 // Plain -> Premium transition: words become particles, pour into a test tube, liquid cycles colour, tube shakes, erupts, tiles fly into the periodic table.
-function sfx(){try{const AC=window.AudioContext||window.webkitAudioContext,a=new AC(),t=a.currentTime+0.05,M=a.createGain();M.gain.value=0.8;M.connect(a.destination);
-  const nb=a.createBuffer(1,a.sampleRate*2,a.sampleRate),nd=nb.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1;
-  function noise(t0,dur,f0,f1,g0,type){const s=a.createBufferSource();s.buffer=nb;s.loop=true;const f=a.createBiquadFilter();f.type=type||'bandpass';f.Q.value=1.2;f.frequency.setValueAtTime(f0,t0);f.frequency.exponentialRampToValueAtTime(f1,t0+dur);const g=a.createGain();g.gain.setValueAtTime(0.0001,t0);g.gain.linearRampToValueAtTime(g0,t0+dur*0.5);g.gain.exponentialRampToValueAtTime(0.0001,t0+dur);s.connect(f);f.connect(g);g.connect(M);s.start(t0);s.stop(t0+dur+0.1)}
-  function tone(t0,dur,f0,f1,g0,type){const o=a.createOscillator();o.type=type||'sine';o.frequency.setValueAtTime(f0,t0);o.frequency.exponentialRampToValueAtTime(f1,t0+dur);const g=a.createGain();g.gain.setValueAtTime(0.0001,t0);g.gain.linearRampToValueAtTime(g0,t0+0.01);g.gain.exponentialRampToValueAtTime(0.0001,t0+dur);o.connect(g);g.connect(M);o.start(t0);o.stop(t0+dur+0.05)}
-  noise(t,3.0,300,2600,0.16);tone(t+1.9,1.1,50,120,0.3);
-  noise(t+3.0,0.9,5000,180,0.7,'lowpass');tone(t+3.0,0.8,95,28,0.8);
-  const pent=[880,1175,1320,1760,2093,2637];for(let i=0;i<16;i++)tone(t+3.05+Math.random()*1.1,0.5,pent[i%6]*(1+Math.random()*0.01),pent[i%6]*0.99,0.05,'sine');
-  [523,659,784,1047,1319,1568].forEach((f,i)=>tone(t+4.1+i*0.13,1.6,f,f*0.998,0.07,'triangle'))}catch(e){}}
- function trTube(done){if(FX.sound)sfx();
+ function trTube(done){
  const body=document.body,plain=document.getElementById('plain');
  const W=innerWidth,H=innerHeight,dpr=Math.min(devicePixelRatio||1,2);
  const cs0=getComputedStyle(body),bg0=cs0.backgroundColor,fg0=cs0.color;
